@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<a href="https://azatyalcin.com">
+<a href="https://sade.network/" target="_blank" rel="noopener noreferrer">
   <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=34&duration=2600&pause=100000&color=DC2626&center=true&vCenter=true&repeat=false&width=900&height=70&lines=AZAT+YAL%C3%87IN+%7C+CIO+%40+SADE+NETWORK" alt="AZAT YALÇIN | CIO @ SADE NETWORK"/>
 </a>
 <br/>
@@ -15,7 +15,7 @@
 <br/>
 
 <a href="https://azatyalcin.com"><img src="https://img.shields.io/badge/WEB-azatyalcin.com-0D0D0D?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=DC2626" alt="Website"/></a>
-<a href="https://sade.network/tr"><img src="https://img.shields.io/badge/SADE-NETWORK-0D0D0D?style=for-the-badge&logo=cloudflare&logoColor=white&labelColor=DC2626" alt="Sade Network"/></a>
+<a href="https://sade.network/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/SADE-NETWORK-0D0D0D?style=for-the-badge&logo=cloudflare&logoColor=white&labelColor=DC2626" alt="Sade Network"/></a>
 <a href="https://www.youtube.com/@emarex6622"><img src="https://img.shields.io/badge/YOUTUBE-%40emarex6622-0D0D0D?style=for-the-badge&logo=youtube&logoColor=white&labelColor=DC2626" alt="YouTube"/></a>
 <br/>
 <a href="https://www.instagram.com/azatyalc/"><img src="https://img.shields.io/badge/INSTAGRAM-%40azatyalc-0D0D0D?style=for-the-badge&logo=instagram&logoColor=white&labelColor=DC2626" alt="Instagram"/></a>
@@ -48,7 +48,7 @@
      Active: active (running) ● yeni fırsatlara, otomasyon projelerine ve dijital fikirlere açık
 ```
 
-Sahada kurduğum donanım ve ağ altyapısını, yazdığım otomasyonlarla birleştiriyorum. Active Directory ortamından sunucu odasına, Discord ekosistemlerinden 7/24 çalışan arka plan servislerine kadar kararlı, güvenli ve ölçeklenebilir sistemler kuruyorum.
+<a href="https://sade.network/" target="_blank" rel="noopener noreferrer"><b>Sade Network</b></a> bünyesinde CIO olarak sahada kurduğum donanım ve ağ altyapısını, yazdığım otomasyonlarla birleştiriyorum. Active Directory ortamından sunucu odasına, Discord ekosistemlerinden 7/24 çalışan arka plan servislerine kadar kararlı, güvenli ve ölçeklenebilir sistemler kuruyorum.
 
 <div align="center">
 
